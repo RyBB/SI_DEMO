@@ -1,0 +1,28 @@
+{
+  "name": "kintone-ts-customization",
+  "version": "1.0.0",
+  "description": "A TypeScript project for customizing kintone using Vite.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@kintone/rest-api-client": "^5.7.1",
+    "dayjs": "^1.11.13"
+  },
+  "devDependencies": {
+    "@kintone/dts-gen": "^8.1.1",
+    "typescript": "^4.0.0",
+    "vite": "^2.0.0"
+  },
+  "keywords": [
+    "kintone",
+    "typescript",
+    "vite",
+    "customization"
+  ],
+  "author": "",
+  "license": "MIT"
+}
